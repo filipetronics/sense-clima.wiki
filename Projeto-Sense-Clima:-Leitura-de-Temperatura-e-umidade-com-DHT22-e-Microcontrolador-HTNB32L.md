@@ -2,7 +2,7 @@ Esse é o relatório de Projeto de desenvolvimento de um dispositivo que faz lei
 
 Ele envia as informações para tópicos MQTT. A leitura de temperatura e umidade será realizada via sensor DHT22 conectado ao microcontrolador HTNB32L.
 
-PROJETO SENSE CLIMA
+PROJETO SENSE CLIMA  
 Nome completo: SenseClima – Estação Ambiental MQTT
 
 2.1.Objetivo
