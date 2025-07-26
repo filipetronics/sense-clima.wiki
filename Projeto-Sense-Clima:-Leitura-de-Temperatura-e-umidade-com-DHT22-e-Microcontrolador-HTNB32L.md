@@ -29,3 +29,20 @@ o Porta: 1883
 2.3.2. Envio via MQTT  
 • Publicar os dados nos tópicos padronizados (ver seção 2.4).  
 • O envio dos dados deve ser feito em intervalos definidos pelo próprio desenvolvedor.  
+
+2.3.3. Recebimento via MQTT  
+• Escutar tópico MQTT para controle do intervalo de envio.  
+• Atualizar o intervalo de leitura/transmissão caso receba comandos válidos.  
+2.3.4. Economia de energia  
+• O dispositivo deverá utilizar modo low power entre as leituras e transmissões.  
+• Os desenvolvedores deverão determinar os melhores valores de intervalo entre leitura e envio  
+para garantir o equilíbrio entre economia de energia e funcionalidade do sistema.  
+
+2.4.Tópicos MQTT Padronizados
+
+IMPORTANTE: Cada desenvolvedor deverá substituir <ambiente> pelo nome do local e <board> por
+um identificador único para o dispositivo, ambos em letras minúsculas e sem espaços.  
+
+<img width="1131" height="164" alt="image" src="https://github.com/user-attachments/assets/6b7cf627-d569-402b-b00e-3917ba1ee068" />
+
+
