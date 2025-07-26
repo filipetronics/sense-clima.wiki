@@ -56,7 +56,9 @@ Abaixo, a imagem de como ficou a montagem no protoboard:
 
 <img width="1012" height="589" alt="image" src="https://github.com/user-attachments/assets/a177fe7a-06a0-4951-9e4a-9fb3b89f5979" />
 
-a Comunicação com MQTT está sendo feita normalmente, no topico padronizado:
+
+
+a Comunicação com MQTT está sendo feita normalmente, de acordo com o tópico padronizado, segue evidência:
 
 <img width="1245" height="704" alt="image" src="https://github.com/user-attachments/assets/ee420714-9ce0-46ba-a4d8-46033a5b60b1" />
 
