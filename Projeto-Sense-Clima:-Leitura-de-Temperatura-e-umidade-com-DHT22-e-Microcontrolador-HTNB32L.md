@@ -17,3 +17,15 @@ alimentado por bateria, adotando práticas de economia de energia para aumentar 
 • Conectividade: NB-IoT (via modem interno do HTNB32L)  
 • Alimentação: Bateria recarregável (ex: Li-Ion 3.7 V)  
 • Broker MQTT:  
+o IP: 131.255.82.115  
+o Porta: 1883  
+• PCB personalizada: obrigatória para montagem do dispositivo final
+  
+2.3.Requisitos Funcionais  
+2.3.1. Leitura do sensor DHT22  
+• Capturar os valores de temperatura (em °C) e umidade relativa (%).  
+• Validar os dados lidos; caso inválidos, publicar "NaN".  
+
+2.3.2. Envio via MQTT  
+• Publicar os dados nos tópicos padronizados (ver seção 2.4).  
+• O envio dos dados deve ser feito em intervalos definidos pelo próprio desenvolvedor.  
