@@ -45,4 +45,10 @@ um identificador único para o dispositivo, ambos em letras minúsculas e sem es
 
 <img width="1131" height="164" alt="image" src="https://github.com/user-attachments/assets/6b7cf627-d569-402b-b00e-3917ba1ee068" />
 
+Neste caso, temos:
+
+<img width="842" height="99" alt="image" src="https://github.com/user-attachments/assets/50e74858-ef5d-420d-b64d-63e33baf8e33" />
+
+
+
 
