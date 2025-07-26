@@ -40,15 +40,14 @@ para garantir o equilíbrio entre economia de energia e funcionalidade do sistem
 
 2.4.Tópicos MQTT Padronizados
 
-IMPORTANTE: Cada desenvolvedor deverá substituir <ambiente> pelo nome do local e <board> por
-um identificador único para o dispositivo, ambos em letras minúsculas e sem espaços.  
+A comunicação entre o dispositivo e o servidor é realizada por meio do protocolo MQTT, utilizando rede NB-IoT.  
+O uso de tópicos padronizados garante compatibilidade e rastreabilidade dos dados transmitidos.
 
-<img width="1131" height="164" alt="image" src="https://github.com/user-attachments/assets/6b7cf627-d569-402b-b00e-3917ba1ee068" />
-
-Neste caso, temos:
+Neste caso, temos os tópicos padronizados:
 
 <img width="842" height="99" alt="image" src="https://github.com/user-attachments/assets/50e74858-ef5d-420d-b64d-63e33baf8e33" />
 
 Abaixo, a imagem de como ficou a montagem no protoboard:
 
 <img width="1012" height="589" alt="image" src="https://github.com/user-attachments/assets/a177fe7a-06a0-4951-9e4a-9fb3b89f5979" />
+
