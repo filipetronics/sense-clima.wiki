@@ -47,6 +47,11 @@ Neste caso, temos os tópicos padronizados:
 
 <img width="842" height="99" alt="image" src="https://github.com/user-attachments/assets/50e74858-ef5d-420d-b64d-63e33baf8e33" />
 
+O esquema de ligação do sensor ao hardware:  
+
+<img width="1216" height="836" alt="image" src="https://github.com/user-attachments/assets/202dfb28-dafe-4ea4-8466-0ff2de82c5e7" />
+
+
 Abaixo, a imagem de como ficou a montagem no protoboard:
 
 <img width="1012" height="589" alt="image" src="https://github.com/user-attachments/assets/a177fe7a-06a0-4951-9e4a-9fb3b89f5979" />
