@@ -49,6 +49,6 @@ Neste caso, temos:
 
 <img width="842" height="99" alt="image" src="https://github.com/user-attachments/assets/50e74858-ef5d-420d-b64d-63e33baf8e33" />
 
+Abaixo, a imagem de como ficou a montagem no protoboard:
 
-
-
+<img width="1012" height="589" alt="image" src="https://github.com/user-attachments/assets/a177fe7a-06a0-4951-9e4a-9fb3b89f5979" />
