@@ -11,7 +11,7 @@ umidade do ambiente, utilizando o sensor DHT22, e enviar essas informações via
 broker remoto. O projeto deverá obrigatoriamente utilizar o microcontrolador iMCP HTNB32L e ser
 alimentado por bateria, adotando práticas de economia de energia para aumentar sua autonomia.
 
-2.2.Componentes Utilizados
+2.2.Componentes Utilizados  
 • Microcontrolador: iMCP HTNB32L  
 • Sensor de temperatura e umidade: DHT22 (GPIO)  
 • Conectividade: NB-IoT (via modem interno do HTNB32L)  
